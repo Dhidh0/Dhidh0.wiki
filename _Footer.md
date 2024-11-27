@@ -1,0 +1,1 @@
+![](file:///C:/Users/luizs/Downloads/Diagrama_Sequencia_Editar_Atividade.png)
