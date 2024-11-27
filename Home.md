@@ -40,10 +40,9 @@ Vou criar os diagramas para os três casos descritos acima. Gerando em sequênci
 
 Os diagramas de atividades para os casos de uso expandidos foram gerados. Você pode baixá-los abaixo:
 
-1. **Registrar Atividade**: [[Download](sandbox:/mnt/data/Diagrama_Registrar_Atividade.png)](sandbox:/mnt/data/Diagrama_Registrar_Atividade.png)
-2. **Consultar Atividades**: [[Download](sandbox:/mnt/data/Diagrama_Consultar_Atividades.png)](sandbox:/mnt/data/Diagrama_Consultar_Atividades.png)
-3. **Editar Atividade**: [[Download](sandbox:/mnt/data/Diagrama_Editar_Atividade.png)](sandbox:/mnt/data/Diagrama_Editar_Atividade.png)
-
+1. **Registrar Atividade**: ![](file:///C:/Users/luizs/Downloads/Diagrama_Registrar_Atividade.png)
+2. **Consultar Atividades**: ![](file:///C:/Users/luizs/Downloads/Diagrama_Consultar_Atividades.png)
+3. **Editar Atividade**: ![](file:///C:/Users/luizs/Downloads/Diagrama_Editar_Atividade.png)
 ---
 
 ### 3. **Diagramas de Sequência**
@@ -51,10 +50,9 @@ Vou criar os diagramas de sequência correspondentes aos três casos de uso desc
 
 Os diagramas de sequência para os casos de uso foram gerados. Aqui estão os links para download:
 
-1. **Registrar Atividade**: [[Download](sandbox:/mnt/data/Diagrama_Sequencia_Registrar_Atividade.png)](sandbox:/mnt/data/Diagrama_Sequencia_Registrar_Atividade.png)
-2. **Consultar Atividades**: [[Download](sandbox:/mnt/data/Diagrama_Sequencia_Consultar_Atividades.png)](sandbox:/mnt/data/Diagrama_Sequencia_Consultar_Atividades.png)
-3. **Editar Atividade**: [[Download](sandbox:/mnt/data/Diagrama_Sequencia_Editar_Atividade.png)](sandbox:/mnt/data/Diagrama_Sequencia_Editar_Atividade.png)
-
+1. **Registrar Atividade**: ![](file:///C:/Users/luizs/Downloads/Diagrama_Sequencia_Registrar_Atividade.png)
+2. **Consultar Atividades**: ![](file:///C:/Users/luizs/Downloads/Diagrama_Sequencia_Consultar_Atividades.png)
+3. **Editar Atividade**: ![](file:///C:/Users/luizs/Downloads/Diagrama_Sequencia_Editar_Atividade.png)
 ---
 
 ### 4. **Operações na Classe Abstrata Sistema**
